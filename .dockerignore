@@ -1,0 +1,16 @@
+.git
+.gitignore
+.github
+.kilo
+node_modules
+*.md
+install.ps1
+LICENSE
+THIRD_PARTY_NOTICES.md
+README.md
+CODEBASE-MEMORY-SETUP.md
+docker-compose.yml
+env
+*.env
+.env
+.env.*
