@@ -6,7 +6,9 @@ https://github.com/DeusData/codebase-memory-mcp
 
 [![Docker Pulls](https://img.shields.io/docker/pulls/brgjr10/codebase-memory-mcp?logo=docker&label=Docker%20Pulls)](https://hub.docker.com/repository/docker/brgjr10/codebase-memory-mcp)
 [![Docker Image Size](https://img.shields.io/docker/image-size/brgjr10/codebase-memory-mcp/latest?logo=docker&label=Image%20Size)](https://hub.docker.com/repository/docker/brgjr10/codebase-memory-mcp)
+[![Docker Image](https://img.shields.io/docker/v/brgjr10/codebase-memory-mcp/latest?logo=docker&style=flat)](https://hub.docker.com/repository/docker/brgjr10/codebase-memory-mcp/general)
+[![GitHub release](https://img.shields.io/github/v/release/brgjr10/codebase-memory-mcp?logo=github&style=flat)](https://github.com/brgjr10/codebase-memory-mcp/releases)
+[![GitHub Packages](https://img.shields.io/badge/ghcr.io-codebase-memory-mcp-blue?logo=github&style=flat)](https://github.com/brgjr10/codebase-memory-mcp/packages)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/brgjr10/codebase-memory-mcp/docker-publish.yml?branch=master&style=flat)](https://github.com/brgjr10/codebase-memory-mcp/actions/workflows/docker-publish.yml)
 
-This image is built and published to [Docker Hub](https://hub.docker.com/repository/docker/brgjr10/codebase-memory-mcp) automatically via GitHub Actions on every push to `main`.
-
-<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/d2277b2d-7498-489c-b898-e64096de61d7" />
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/d94f08c2-849f-4871-b5f2-720b85e8cfb5" />
