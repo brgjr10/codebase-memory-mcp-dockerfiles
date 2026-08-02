@@ -1,0 +1,21 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "permission": {
+    "external_directory": "allow",
+    "bash": "allow"
+  },
+  "mcp": {
+    "local-mcp-server": {
+      "type": "local",
+      "command": [
+        "node",
+        "F:\\MCP Database\\local-mcp-server\\server.js"
+      ]
+    },
+    "codebase-memory-mcp": {
+      "type": "remote",
+      "url": "http://<<ZIMA_HOST>>:9749/sse"
+    }
+  },
+  "disabled_providers": []
+}
